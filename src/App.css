@@ -1,0 +1,20 @@
+.App-header {
+  background-color: #fce4ec;
+  padding: 20px;
+  text-align: center;
+}
+
+.services {
+  margin: 20px;
+  text-align: left;
+  color: #907684;
+}
+
+.services h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.services ul li {
+  margin-bottom: 5px;
+}
